@@ -1,0 +1,7 @@
+architecture=simple_cnn_gap
+img_size=128
+labels=other,peugeot_206
+preprocess=divide_by_255
+test_accuracy≈0.79
+val_accuracy≈0.83
+notes=trained_with_augmentation_early_stopping_best_val_checkpoint

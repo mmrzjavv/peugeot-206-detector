@@ -1,0 +1,40 @@
+# Virtual environments
+venv/
+.venv/
+dl_venv/
+dl_dml/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Local / IDE
+.idea/
+.vscode/
+.cursor/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Secrets / env
+.env
+.env.*
+*.pem
+credentials.json
+
+# Dataset (scrape locally — see README)
+images/
+data/
+
+# Runtime logs
+logs/
+*.log
+
+# Temp
+tmp/
+temp/
+test_save.keras

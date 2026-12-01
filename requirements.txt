@@ -1,0 +1,12 @@
+# Training on Windows GPU: Python 3.10 + DirectML (tensorflow-directml-plugin needs TF 2.10)
+tensorflow-cpu==2.10.0
+tensorflow-directml-plugin
+numpy<2
+matplotlib
+seaborn
+scikit-learn
+pandas
+pillow
+streamlit
+requests
+opencv-python-headless
