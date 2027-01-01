@@ -6,6 +6,17 @@ Training images are collected from [bama.ir](https://bama.ir) listing photos via
 
 ---
 
+
+## Screenshots
+
+| Start page | Peugeot 206 detected | Other car detected |
+|------------|----------------------|--------------------|
+| ![Start page](docs/screenshots/01-home.png) | ![Peugeot 206 prediction](docs/screenshots/02-peugeot-206-prediction.png) | ![Other car prediction](docs/screenshots/03-other-car-prediction.png) |
+
+The sample photos come from Wikimedia Commons.
+
+---
+
 ## Features
 
 - Scrape Peugeot 206 and other common Iranian car images from Bama
@@ -60,8 +71,18 @@ Example plots after training:
 
 ## Setup
 
+Linux / macOS:
+
+```bash
+python3 -m venv venv
+source venv/bin/activate
+python -m pip install --upgrade pip
+pip install -r requirements.txt
+```
+
+Windows (PowerShell):
+
 ```powershell
-# From the project root
 python -m venv venv
 .\venv\Scripts\activate
 python -m pip install --upgrade pip
@@ -107,11 +128,11 @@ This will:
 
 ## 3) Run the app
 
-```powershell
-streamlit run app\app.py --server.port 18080
+```bash
+streamlit run app/app.py
 ```
 
-Open **http://127.0.0.1:18080**, upload a car photo, and view the prediction.
+Open the local URL shown in the terminal (usually **http://localhost:8501**), upload a car photo, and view the prediction.
 
 A pretrained `models/peugeot_206_model.keras` is included so you can try the app without scraping/training first.
 
